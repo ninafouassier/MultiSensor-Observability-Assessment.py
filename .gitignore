@@ -1,0 +1,13 @@
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+.env
+.DS_Store
+.vscode/
+.idea/
+EO_Observability_Monitor_*/
+*.tif
+*.gpkg
+*.sqlite
+*.qgz
