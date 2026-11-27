@@ -19,7 +19,7 @@ Database workflow    : SQLite analytical DB (tables + SQL views) next to GeoPack
 Dynamic outputs      : 2 poster-grade figures (PNG + PDF), styled QGIS project (.qgz),
                        CSV / GPKG / SQLite / JSON report - everything timestamped.
 
-Run it inside the QGIS conda environment :   python eo_observability_pipeline.py
+Run it inside the QGIS conda environment :   python MultiSensor-Observability-Assessment.py
 """
 from __future__ import annotations
 
