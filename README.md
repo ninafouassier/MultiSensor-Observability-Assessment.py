@@ -1,5 +1,14 @@
 # EO Observability Monitor: Sentinel-1 SAR vs Sentinel-2 Optical
 
+## Key Results & Visual Outputs
+
+### 1. Multi-Sensor Observability Dashboard
+![Seeing through the storm – Multi-sensor observability dashboard](assets/01_EO_Observability_Dashboard.png)
+
+### 2. Temporal Phase Atlas
+![Temporal phase atlas](assets/02_EO_Phase_Atlas.png)
+
+
 A Python / PyQGIS pipeline that measures how well **optical (Sentinel-2 L2A)** and **C-band radar (Sentinel-1 GRD)** observe the ground during an extreme weather event, and where radar fills the gaps left by clouds.
 
 The default case study is the **Western/Central Alps, June–August 2024**, with July 2024 as the crisis window. Everything is retrieved from open APIs, so **no input file is required**.
@@ -104,4 +113,4 @@ Example:
 
 *Contains modified Copernicus Sentinel data.*
 
-![Seeing through the storm – Multi-sensor observability dashboard](assets/01_EO_Observability_Dashboard.png)
+
