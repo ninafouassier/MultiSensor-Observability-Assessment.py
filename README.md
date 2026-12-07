@@ -103,3 +103,5 @@ Example:
 - Basemap: Esri World Shaded Relief
 
 *Contains modified Copernicus Sentinel data.*
+
+![Seeing through the storm – Multi-sensor observability dashboard](assets/01_EO_Observability_Dashboard.png)
